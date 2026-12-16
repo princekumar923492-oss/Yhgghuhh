@@ -1,5 +1,0 @@
-python-telegram-bot
-aiohttp==3.10.11
-python-dotenv==1.0.1
-Flask==3.0.3
-tzdata==2024.2
