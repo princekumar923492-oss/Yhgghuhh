@@ -43,9 +43,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Essential: Get Bot Token
-TOKEN = os.getenv('TELEGRAM_BOT_TOKEN', '8861484552:AAEQuNdoapRmDigk8fveX7yfZ_QiBOvtkNA')
-if not TOKEN or TOKEN == "8861484552:AAEQuNdoapRmDigk8fveX7yfZ_QiBOvtkNA":
-    TOKEN = "8861484552:AAEQuNdoapRmDigk8fveX7yfZ_QiBOvtkNA" # FALLBACK - Highly recommended to use .env
+TOKEN = os.getenv('TELEGRAM_BOT_TOKEN', '9006838872:AAEVsbF8wta4-StAxvZ81wiLH2GZfI5LfZA')
+if not TOKEN or TOKEN == "9006838872:AAEVsbF8wta4-StAxvZ81wiLH2GZfI5LfZA":
+    TOKEN = "9006838872:AAEVsbF8wta4-StAxvZ81wiLH2GZfI5LfZA" # FALLBACK - Highly recommended to use .env
 
 # Optional: API Configuration — UID/Password API updated to kr-uidpass-to-jwt
 API_BASE_URL = os.getenv('JWT_API_URL', 'https://kr-uidpass-to-jwt.vercel.app/token')
@@ -53,11 +53,11 @@ ACCESS_TOKEN_API_URL = os.getenv('ACCESS_TOKEN_API_URL', 'https://fast-ob55-jwt.
 
 # Optional: Bot Settings
 MAX_FILE_SIZE = int(os.getenv('MAX_FILE_SIZE', 5 * 1024 * 1024))
-ADMIN_ID = int(os.getenv('ADMIN_ID', 8278814873))
+ADMIN_ID = int(os.getenv('ADMIN_ID', 6627454933))
 if not ADMIN_ID or ADMIN_ID == 0:
     print("WARNING: ADMIN_ID environment variable is not set, invalid, or 0.")
 MAX_CONCURRENT_REQUESTS = int(os.getenv('MAX_CONCURRENT_REQUESTS', 5))
-ADMIN_CONTACT_LINK = os.getenv('ADMIN_CONTACT_LINK', 'https://t.me/sxbro')
+ADMIN_CONTACT_LINK = os.getenv('ADMIN_CONTACT_LINK', 'https://t.me/PRINCE_H4X')
 AUTO_PROCESS_CHECK_INTERVAL = int(os.getenv('AUTO_PROCESS_CHECK_INTERVAL', 60))
 # How often (seconds) the live auto-processing status message is refreshed.
 PROGRESS_UPDATE_SECONDS = max(2, int(os.getenv('PROGRESS_UPDATE_SECONDS', 5)))
