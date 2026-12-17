@@ -33,7 +33,7 @@ from Crypto.Util.Padding import pad, unpad
 # ============================================================
 # --- CONFIGURATION (Hardcoded — No .env needed) ---
 # ============================================================
-TOKEN = "9006838872:AAFCe-4desExeaswGpKHfSnyu3SLTRs2j8I"  # <-- Apna bot token yahan daalo
+TOKEN = "9006838872:AAEatwytQIVh7_ay-mYxxEIe6yLGSaKtNBM"  # <-- Apna bot token yahan daalo
 ADMIN_ID = 6627454933                                       # <-- Apna admin ID yahan daalo (0 = disabled)
 ADMIN_CONTACT_LINK = 'https://t.me/Prince_ff_stores'
 
